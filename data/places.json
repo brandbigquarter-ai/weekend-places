@@ -141,6 +141,33 @@
       "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=142b3510-d68c-44c2-97b3-2a2370d6f4df",
       "lat": 37.68707,
       "lng": 129.03794
+    },
+    {
+      "region": "제주",
+      "name": "성산일출봉",
+      "desc": "바다에서 솟아오른 제주 동쪽의 화산봉",
+      "kind": "오름",
+      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500349",
+      "lat": 33.4585,
+      "lng": 126.942
+    },
+    {
+      "region": "제주",
+      "name": "협재해수욕장",
+      "desc": "하얀 모래사장 너머 비양도가 보이는 해변",
+      "kind": "해변",
+      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500697",
+      "lat": 33.3943,
+      "lng": 126.2399
+    },
+    {
+      "region": "제주",
+      "name": "천지연폭포",
+      "desc": "숲 사이로 물줄기가 못에 떨어지는 폭포",
+      "kind": "폭포",
+      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500618",
+      "lat": 33.24694,
+      "lng": 126.55442
     }
   ]
 }
