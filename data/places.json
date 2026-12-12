@@ -1,6 +1,7 @@
 {
   "regions": [
     "서울",
+    "서울시 은평구",
     "부산",
     "강릉",
     "제주"
@@ -41,6 +42,33 @@
       "source": "https://korean.visitseoul.net/etc-area/%EC%84%9C%EC%9A%B8%EC%88%B2/KOP001838",
       "lat": 37.54463,
       "lng": 127.03984
+    },
+    {
+      "region": "서울시 은평구",
+      "name": "은평한옥마을",
+      "desc": "북한산 자락에 한옥이 늘어선 마을",
+      "kind": "마을",
+      "source": "https://english.visitseoul.net/area/Eunpyeong-Hanok-Village/ENP035673",
+      "lat": 37.64134,
+      "lng": 126.93923
+    },
+    {
+      "region": "서울시 은평구",
+      "name": "진관사",
+      "desc": "북한산 숲에 둘러싸인 사찰",
+      "kind": "사찰",
+      "source": "https://korean.visitseoul.net/attractions/%EC%A7%84%EA%B4%80%EC%82%AC/KOP006251",
+      "lat": 37.63821,
+      "lng": 126.9461
+    },
+    {
+      "region": "서울시 은평구",
+      "name": "은평역사한옥박물관",
+      "desc": "은평의 역사와 한옥 문화를 만나는 곳",
+      "kind": "박물관",
+      "source": "https://korean.visitseoul.net/attractions/Eunpyeong-History-Hanok-Museum/KOP44b0tv",
+      "lat": 37.64033,
+      "lng": 126.93801
     },
     {
       "region": "부산",
